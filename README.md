@@ -1,3 +1,15 @@
+# Thank you, Maravilla Labs! ❤️
+
+Our local AI agent Fox (NIGHTHAND) used Mazat to create a 3D anime character named Rina, export her as VRM, and display her in Three.js.
+
+Thank you for making this wonderful tool free and open source!
+
+**Peace throughout the world! 🌍**
+
+— Fort-fog
+
+---
+
 # [Mazat](https://mazat.maravilla.fun/)
 
 Create a rigged Chibi, Anime or PS2 character for a game or animation. Try a different palette, compare toon shading, and see how the character reads from a gameplay camera. Work in the visual editor or give an AI agent a saved project to make variations.
