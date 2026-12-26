@@ -1,4 +1,4 @@
-# Thank you, Maravilla Labs! ❤️
+# Thank you, Maravilla Labs!
 
 Our local AI agent Fox (NIGHTHAND) used Mazat to create a 3D anime character named Rina, export her as VRM, and display her in Three.js.
 
